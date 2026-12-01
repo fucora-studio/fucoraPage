@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 805 288.8755981">
+  <defs>
+    <style>
+      .cls-1{font-family:&apos;Mr Headlines Fancy&apos;, sans-serif;font-size:45px;fill:#ffffff}
+      .cls-2{font-family:&apos;Mr Headlines Fancy&apos;, sans-serif;font-size:45px;fill:#999999}
+    </style>
+  </defs>
+  <title>Artboard 2</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <g>
+      <text transform="matrix(5.2121844 0 0 5.879718 127.8592533 240.6395266)" x="0" y="0" xml:space="preserve" class="cls-1"><tspan x="0" y="0">FCRA</tspan></text>
+      <text transform="matrix(5.2121844 0 0 5.879718 6.6912351 240.6395266)" x="0" y="0" xml:space="preserve" class="cls-2"><tspan x="0" y="0">{</tspan></text>
+      <text transform="matrix(5.2121844 0 0 5.879718 690.5232168 240.6395266)" x="0" y="0" xml:space="preserve" class="cls-2"><tspan x="0" y="0">}</tspan></text>
+    </g>
+  </g>
+</svg>

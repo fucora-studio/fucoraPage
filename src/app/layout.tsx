@@ -39,12 +39,11 @@ export default function RootLayout({
 	return (
 		<html lang="en" className={cn(jetbrainsMono.variable, "font-sans", figtree.variable)}>
 			<head>
-				<link rel="icon" href="/favicon.png" type="image/svg+xml"></link>
+				<link rel="icon" href="/favicon.svg" type="image/svg+xml"></link>
 			</head>
 			<body className={`${geistSans.variable} ${geistMono.variable} antialiased relative`}>
 				<NavBar/>
 				{children}
-				<Footer/>
 			</body>
 		</html>
 	);

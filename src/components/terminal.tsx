@@ -68,23 +68,22 @@ export default function Terminal() {
     
     return (
         <div 
-            style={{ borderRadius: '12px' }}
+            style={{ borderRadius: '10px' }}
             className={`
                 flex flex-col justify-items-start border-none
-                bg-fucoraTerminal h-[60vw] p-3 w-[85vw] md:w-[70vw] md:h-[18vw] lg:h-[18vw] shadow-md shadow-fucoraGlow
+                bg-fucoraTerminal h-[70vh] p-3 w-[70vw] md:h-[18vw] lg:h-[18vw]
+                inset-shadow-sm inset-shadow-indigo-500/30
                 ${JetBrains.className}`
             }
         >
             <div className="flex flex-col">
                 {history.map((item, index) =>(
-                    <div key={index}>                   
-                        <div className="flex flex-row">
-                            <span className="text-green-500">fucora@app</span>
-                            <span>:</span>
-                            <span className="text-blue-500">~</span>
-                            <span>$ {item.input}</span>
-                        </div>
-
+                    <div key={index}> 
+                        <p className="text-green-500">fcra@fucora
+                            <a className="text-foreground">:</a>
+                            <a className="text-blue-500">~</a>
+                            <a className="text-foreground">$ {item.input}</a>
+                        </p>
                         <div className="">
                             {item.output}
                         </div>
@@ -92,12 +91,8 @@ export default function Terminal() {
                 ))}
             </div>
             <form className='relative flex gap-1' onSubmit={process_cmd}>
-                <div className="font-bold h-3 shrink-0">
-                    <span className="text-green-500">fucora@app</span> 
-                    <span>:</span>
-                    <span className="text-blue-500">~</span>
-                    <span>$</span>                    
-                </div>
+                <p className="text-green-500">fcra@fucora<a className="text-foreground">:</a><a className="text-blue-500">~</a><a className="text-foreground">$</a></p>
+                
 
                 <div className="relative h-3">
                     <input
