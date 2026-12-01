@@ -1,17 +1,26 @@
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+	title: "Projects | Fucora",
+	description: "Official Fucora Page, Home of multiple projects created by Fucora Team",
+	openGraph: {
+    url: 'https://fucora.app/projects',
+    siteName: 'Projects | Fucora',
+    locale: 'en_AU',
+    type: 'website',
+  },
+};
+
 export default function Projects() {
     return(
-        <div className="relative flex flex-col justify-between items-center mt-20">
-            <div className="absolute z-10">
-                <div className="flex flex-col rounded-2xl border-transparent bg-fucoraCards p-3 w-[80vw] h-[13vh] md:w-[30vw] md:h-[15vh] item-center justify-center">
-                    <a href="https://tally.fucora.app" className="flex flex-col w-[75vw] md:w-[28vw] md:h-[30vh] md:pt-4">
-                        <div className="flex flex-row">
-                            <img src='null' alt="tally logo"></img>
-                            <p className="text-lg pl-3">Tally</p>
-                        </div>
-                        <p className="text-sm">Pre Exam Tracker for UNSW student by UNSW student</p>
-                    </a>
+        <div className="flex justify-center items-center">
+            <a href='https://tally.fucora.app' rel='noopener noreferrer' className='flex flex-col'>
+                <div className="flex flex-row">
+                    <img src='/TALY-logo.svg' alt="tally logo" className='w-[3vw] h-[3vh]'></img>
+                    <p className="text-lg pl-3">Fucora Tally</p>
                 </div>
-            </div>
+                <p className="text-md">UNSW Pre-Exam marks tracker</p>
+            </a>
         </div>
     )
 }
