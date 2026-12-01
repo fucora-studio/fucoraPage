@@ -22,7 +22,7 @@
 	--font-mono: var(--font-geist-mono);
 
 	--color-fucoraCards: #3C3D37;
-	--color-fucoraTerminal: #1C2541;
+	/* --color-fucoraTerminal: #1C2541; */
 }
 
 html, body {

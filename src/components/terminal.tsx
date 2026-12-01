@@ -49,7 +49,7 @@ export default function Terminal() {
             style={{ borderRadius: '10px' }}
             className={`
                 flex flex-col justify-items-start border-none
-                bg-fucoraTerminal h-[70vh] p-3 w-[70vw] md:h-[18vw] lg:h-[18vw]
+                bg-fucoraCards h-[70vh] p-3 w-[70vw] md:h-[18vw] lg:h-[18vw]
                 inset-shadow-sm inset-shadow-indigo-500/30
                 ${JetBrains.className}`
             }
@@ -69,7 +69,7 @@ export default function Terminal() {
                 ))}
             </div>
             <form className='relative flex gap-1' onSubmit={process_cmd}>
-                <p className="text-highlight">  ra@fucora
+                <p className="text-highlight">fcra@fucora
                     <a className="text-foreground">:</a>
                     <a className="text-red-300">~</a>
                     <a className="text-foreground">$</a>

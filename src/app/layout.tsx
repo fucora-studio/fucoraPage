@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, JetBrains_Mono, Figtree } from "next/font/google";
 import "./globals.css";
-import NavBar from "../components/navbar";
+import NavBar from "@/components/navbar";
 import { cn } from "@/lib/utils";
 
 const figtree = Figtree({subsets:['latin'],variable:'--font-sans'});
@@ -40,7 +40,9 @@ export default function RootLayout({
 			<head>
 				<link rel="icon" href="/favicon.svg" type="image/svg+xml"></link>
 			</head>
-			<body className={`${geistSans.variable} ${geistMono.variable} antialiased relative`}>
+			<body
+				style={{ backgroundImage: "url('/bgimg.png')" }}
+				className={`${geistSans.variable} ${geistMono.variable} antialiased relative bg-[url('/public/bgimg.png')]`}>
 				<NavBar/>
 				{children}
 			</body>

@@ -20,8 +20,7 @@ export default function About() {
                     </div>
                     <p className="mt-3 text-sm md:text-base lg:text-lg">
                         Our mission is to offers a solution to others by utilising our projects,
-                        such as tally to track pre-exam marks for UNSW student,
-                        ticker to track investment portfolio and much more.<br/><br/>
+                        such as tally to track pre-exam marks for UNSW student and much more to come.<br/><br/>
                         Provide a place where future computer science students to
                         gain experience they need as it's getting harder and harder to
                         land an internship in the past year due to high layoffs rate.

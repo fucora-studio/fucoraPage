@@ -3,7 +3,7 @@ import Link from 'next/link';
 export default function NavBar() {
 
     return (
-        <div className='fixed top-0 left-0 z-50 flex flex-row justify-between min-w-full backdrop-blur-lg pb-1.5'>
+        <div className='fixed top-0 left-0 z-50 flex flex-row justify-between min-w-full backdrop-blur-xl pb-1.5'>
             <div className='flex flex-row justify-between pt-[1vh]'>
                 <Link href="/" className='mr-2 pl-2'>
                     <img src="/favicon.svg" alt='Logo' className='w-[4vw] h-[4vh]'/>
