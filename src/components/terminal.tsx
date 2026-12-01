@@ -21,38 +21,16 @@ export default function Terminal() {
         setCmd(cmd.trim());
         const cleanInput = cmd.toLowerCase();
 
-         if (cleanInput.startsWith("cd")) {
+        if (cleanInput === 'help') {}
+        if (cleanInput.startsWith("cd")) {
             if (cleanInput.includes("about")) {
                 router.replace("/about");
             } else if (cleanInput.includes("projects")) {
                 router.replace("/projects");
             }
-        } else if(cleanInput.startsWith("status check")) {
-            if (cleanInput == "status check --all") {
-                newResponse = (
-                    <div className="flex flex-col">
-                        <div className="flex flex-row">
-                            <p>[RUNNING]</p>
-                            <p>Fucora Hub: Fucora 1.0.0</p>
-                        </div>
-                        <div className="flex flex-row">
-                            <p>[CONSTRUCTION]</p>
-                            <p>Tally: Construction</p>
-                        </div>
-                    </div>
-                    
-                );
-            } else {
-                newResponse = (
-                    <div className="flex flex-row">
-                        <p>[RUNNING]</p>
-                        <p>Fucora Hub: Fucora 1.0.0</p>
-                    </div>
-                );
-            }
-        } else if(cleanInput.startsWith('open blueprint')) {
+        } else if(cleanInput === 'figma') {
             newResponse = (<p>Under Construction</p>);
-        } else if (cleanInput == 'clear') {
+        } else if (cleanInput === 'clear') {
             clear = true;
         } else {
             newResponse = (<p>Command {cmd} not found</p>);
@@ -79,9 +57,9 @@ export default function Terminal() {
             <div className="flex flex-col">
                 {history.map((item, index) =>(
                     <div key={index}> 
-                        <p className="text-green-500">fcra@fucora
+                        <p className="text-highlight">fcra@fucora
                             <a className="text-foreground">:</a>
-                            <a className="text-blue-500">~</a>
+                            <a className="text-red-300">~</a>
                             <a className="text-foreground">$ {item.input}</a>
                         </p>
                         <div className="">
@@ -91,9 +69,11 @@ export default function Terminal() {
                 ))}
             </div>
             <form className='relative flex gap-1' onSubmit={process_cmd}>
-                <p className="text-green-500">fcra@fucora<a className="text-foreground">:</a><a className="text-blue-500">~</a><a className="text-foreground">$</a></p>
-                
-
+                <p className="text-highlight">  ra@fucora
+                    <a className="text-foreground">:</a>
+                    <a className="text-red-300">~</a>
+                    <a className="text-foreground">$</a>
+                </p>
                 <div className="relative h-3">
                     <input
                     value={cmd}

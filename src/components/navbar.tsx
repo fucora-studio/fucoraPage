@@ -8,7 +8,6 @@ export default function NavBar() {
                 <Link href="/" className='mr-2 pl-2'>
                     <img src="/favicon.svg" alt='Logo' className='w-[4vw] h-[4vh]'/>
                 </Link>
-
                 <Link href="/about" className='pl-1 pt-[0.5vh] text-fucoraText text-xl font-bold'>About</Link>
                 <Link href="/projects" className='pl-2 pt-[0.5vh] text-fucoraText text-xl font-bold'>Projects</Link>
             </div>
@@ -21,9 +20,10 @@ export default function NavBar() {
                     <img className='w-[3vw] h-[3vh]' src='./GitHub_Invertocat_White.svg' alt='GitHub'/>
                 </Link>
                 <Link href='mailto:contact@fucora.app'>
-                    <img className='w-[3vw] h-[3vh]' src='./email.png' alt='email'/>
+                    <svg xmlns="http://w3.org" viewBox="0 0 24 24" className="w-[3vw] h-[3vh]" fill="#FFFFFF">
+                        <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                    </svg>
                 </Link>
-
             </div>
         </div>
     )
